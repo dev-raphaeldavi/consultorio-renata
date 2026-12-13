@@ -66,3 +66,14 @@ body{background:var(--paper);color:var(--ink)}
 .photo-note{background:#fffaf7;border-color:var(--line);color:var(--ink)}
 .section,.address-card,.professional-card{border-color:var(--line)}
 .address-card{background:#fff}
+:root{--ink:#101d52;--primary:#112a80;--primary-strong:#081953;--accent:#ea7105;--peach:#efb377;--cream:#fffaf2;--paper:#fffdf9;--surface:#fbf3e9;--muted:#565870;--line:#e8dfd0}
+.site-header .clinic-symbol,.sidebar .clinic-symbol,.brand .clinic-symbol{width:46px;height:56px;object-fit:contain;border-radius:0}
+.hero{background:linear-gradient(115deg,#fffdf9 48%,#fbefe1)}
+.hero h1 em,.about h2 em{color:#514087}
+.hero-photo{object-fit:cover;object-position:center 30%}
+.care-strip,.login-art{background:#102675;color:white}
+.hero .photo-outline{border-color:#e7770b}
+.workspace .nav-item.active{color:#132787;background:#e9edf9;box-shadow:inset 3px 0 #ea7105}
+.workspace .app-header{border-bottom:2px solid #ddd2b8}
+.workspace .panel-head h2,.workspace h1{color:#102675}
+.km-splash .km-splash-logo img{object-fit:contain}
