@@ -1,0 +1,1 @@
+export function splashScreen(){return '<section class="km-splash" role="status" aria-live="polite" aria-label="Carregando o consultório"><div class="km-splash-content"><div class="km-splash-emblem" aria-hidden="true"><span class="km-splash-orbit"></span><div class="km-splash-logo"><img src="/assets/logo-renata.svg" alt="" width="100" height="100"></div></div></div></section>';}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dra. Renata Lafayette</title><desc id="desc">Retrato editorial temporário para a apresentação do consultório</desc>
+  <rect width="720" height="900" fill="#f7ece7"/>
+  <circle cx="360" cy="320" r="156" fill="#e8b5a7"/>
+  <path d="M204 300c0-142 76-221 158-221s158 79 158 221c-27-36-54-54-82-57-45 48-111 64-185 53-18-3-33-1-49 4Z" fill="#6b4a46"/>
+  <ellipse cx="311" cy="326" rx="13" ry="18" fill="#3c2e2e"/><ellipse cx="409" cy="326" rx="13" ry="18" fill="#3c2e2e"/>
+  <path d="M329 394c21 14 42 14 63 0" fill="none" stroke="#8d554f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M112 900c22-212 119-307 248-307s226 95 248 307Z" fill="#bd7a72"/>
+  <path d="M246 625h228l-30 275H276Z" fill="#fffaf7" opacity=".92"/>
+  <text x="360" y="850" text-anchor="middle" fill="#8d554f" font-family="Georgia,serif" font-size="24" letter-spacing="4">RENATA LAFAYETTE</text>
+</svg>
