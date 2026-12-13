@@ -2,8 +2,8 @@ import { build } from 'esbuild';
 import { readFileSync } from 'node:fs';
 let env = {};
 // A cópia da Renata nunca aponta para o banco da Kamila. Configure no .env ou na Vercel.
-const defaultUrl='';
-const defaultPublicKey='';
+const defaultUrl='https://zivquafkrmohntzczujv.supabase.co';
+const defaultPublicKey='sb_publishable_CD3HfXtUV2SOM7sJWzGo1Q_A6aND81f';
 try { env = Object.fromEntries(readFileSync('.env','utf8').split(/\r?\n/).filter(l=>l.includes('=')&&!l.startsWith('#')).map(l=>{const p=l.indexOf('=');return [l.slice(0,p).trim(),l.slice(p+1).trim().replace(/^['"]|['"]$/g,'')]})); } catch {}
 const publicKey=process.env.VITE_SUPABASE_ANON_KEY||env.VITE_SUPABASE_ANON_KEY||defaultPublicKey;
 if(publicKey.startsWith('sb_secret_'))throw Error('Use somente a chave pública do Supabase no frontend.');
