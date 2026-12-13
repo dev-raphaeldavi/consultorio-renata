@@ -1,7 +1,7 @@
 begin;
 create function public.guard_admin_changes() returns trigger language plpgsql set search_path=public as $$
 begin
- if not is_admin() and (TG_TABLE_NAME='clinical_entries' or (TG_TABLE_NAME='budgets' and new.status='cancelled')) then raise exception 'Somente Kamila pode alterar ou excluir registros'; end if;
+ if not is_admin() and (TG_TABLE_NAME='clinical_entries' or (TG_TABLE_NAME='budgets' and new.status='cancelled')) then raise exception 'Somente Renata pode alterar ou excluir registros'; end if;
  return new;
 end $$;
 create trigger guard_budget_cancel before update on public.budgets for each row execute function public.guard_admin_changes();
@@ -9,7 +9,7 @@ alter table public.clinical_entries add column deleted_at timestamptz;
 create trigger audit_clinical_changes after update on public.clinical_entries for each row execute function public.audit_change();
 create function public.admin_clinical(p_patient uuid,p_entry uuid default null,p_body jsonb default null) returns void language plpgsql security definer set search_path=public as $$
 begin
- if not is_admin() or not is_active() then raise exception 'Somente Kamila pode alterar ou excluir registros'; end if;
+ if not is_admin() or not is_active() then raise exception 'Somente Renata pode alterar ou excluir registros'; end if;
  if p_body is null then
   update clinical_entries set deleted_at=now() where patient_id=p_patient and (p_entry is null or id=p_entry) and deleted_at is null;
  else
@@ -20,7 +20,7 @@ end $$;
 create or replace function public.manage_budget(p_id uuid,p_action text) returns void language plpgsql security definer set search_path=public as $$
 declare b budgets;
 begin
- if not is_admin() or not is_active() then raise exception 'Somente Kamila pode excluir ou reabrir orçamentos'; end if;
+ if not is_admin() or not is_active() then raise exception 'Somente Renata pode excluir ou reabrir orçamentos'; end if;
  select * into b from budgets where id=p_id for update;
  if not found then raise exception 'Orçamento não encontrado'; end if;
  if p_action='cancel' then

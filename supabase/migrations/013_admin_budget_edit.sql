@@ -53,7 +53,7 @@ end $$;
 
 create function public.guard_clinical_revision() returns trigger language plpgsql set search_path=public as $$
 begin
- if (new.body ? 'supersedes' or new.body->>'voided'='true') and not is_admin() then raise exception 'Somente Kamila pode editar ou excluir achados'; end if;
+ if (new.body ? 'supersedes' or new.body->>'voided'='true') and not is_admin() then raise exception 'Somente Renata pode editar ou excluir achados'; end if;
  return new;
 end $$;
 create trigger guard_clinical_revision before insert on public.clinical_entries for each row execute function public.guard_clinical_revision();
