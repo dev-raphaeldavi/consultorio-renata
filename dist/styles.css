@@ -77,3 +77,4 @@ body{background:var(--paper);color:var(--ink)}
 .workspace .app-header{border-bottom:2px solid #ddd2b8}
 .workspace .panel-head h2,.workspace h1{color:#102675}
 .km-splash .km-splash-logo img{object-fit:contain}
+.family-stories h2{max-width:22ch}.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}.story-grid a{display:grid;align-content:start;gap:.55rem}.story-grid img{width:100%;aspect-ratio:346/443;object-fit:cover;border-radius:24px 24px 6px 6px}.story-grid strong{font-size:1.25rem}.story-grid span{color:var(--primary);text-decoration:underline}@media(max-width:640px){.story-grid{grid-template-columns:1fr}.story-grid a{grid-template-columns:100px 1fr;align-content:center;column-gap:16px}.story-grid img{grid-row:span 2;border-radius:12px}.story-grid strong{align-self:end}}
