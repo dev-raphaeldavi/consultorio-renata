@@ -1,0 +1,99 @@
+.site.rl{--sea:#367c88;--ink:#192233;background:white;color:var(--ink);font:16px/1.55 "DM Sans",Arial,sans-serif}
+.rl .rl-wrap{width:min(1090px,89%);margin:auto}
+.rl :is(h1,h2,h3,p,ul,blockquote,figure){margin:0;font-family:inherit;color:inherit}
+.rl :is(h1,h2,h3){font-weight:700;line-height:1.14;letter-spacing:-.035em}
+.rl h1{font-size:clamp(35px,3.7vw,54px)}
+.rl h2{font-size:clamp(29px,3vw,39px)}
+.rl h3{font-size:22px}
+.rl p{color:#495261;line-height:1.65;margin:16px 0}
+.rl a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--sea);font-weight:650}
+.rl a:hover{filter:brightness(.8);text-decoration:underline}
+.rl svg{width:19px;height:19px}
+.rl .rl-top{background:#437f8b;color:white}
+.rl-top .rl-wrap,.rl header,.rl header nav,.rl-contact{display:flex;align-items:center;gap:28px}
+.rl-top .rl-wrap{min-height:38px}
+.rl-top a{color:white;font-size:13px;font-weight:500}
+.rl-top a:nth-last-child(2){margin-left:auto}
+.rl-top svg{width:15px}
+.rl header{justify-content:space-between;position:relative;z-index:3;min-height:91px}
+.rl header .brand img{height:70px!important;width:78px!important;object-fit:contain;background:none}
+.rl header .brand{width:auto;margin:0}
+.rl header nav a{color:var(--ink);font-size:15px}
+.rl header nav a:hover,.rl header nav a:first-child{color:var(--sea)}
+.rl header details{display:none}
+.rl a.rl-btn{background:var(--sea);color:white;border-radius:9px;padding:13px 23px;font-size:15px;gap:14px;transition:transform .2s}
+.rl header a.rl-btn{border-radius:30px}
+.rl a.rl-btn:hover{transform:translateY(-2px);text-decoration:none}
+.rl-hero{position:relative;isolation:isolate;overflow:hidden;background:#f6f6f4;box-shadow:inset 0 7px 18px #16243a0a}
+.rl-hero:before{content:"";position:absolute;inset:-35px;background:url(/assets/rl-bebe.png) right 30% /cover;opacity:.085;filter:blur(23px);z-index:-1}
+.rl-hero .rl-wrap,.rl-bio,.rl-info{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%}
+.rl-hero .rl-wrap{padding:32px 0 22px}
+.rl-hero p{font-size:18px;max-width:470px}
+.rl-hero ul{list-style:none;padding:0;margin:22px 0 30px}
+.rl-hero li{display:flex;align-items:baseline;gap:10px;margin:7px 0}
+.rl-hero li:before{content:"✓";background:#5496a1;color:white;font-size:13px;line-height:18px;flex:none;text-align:center;border-radius:50%;width:18px;font-weight:700}
+.rl-hero a.rl-btn{background:#354456}
+.rl-photo{position:relative;width:min(100%,436px);justify-self:center;aspect-ratio:340/365;overflow:hidden;clip-path:ellipse(51% 65% at 50% 35%)}
+.rl-photo:before{content:"";position:absolute;inset:13% 4% 1%;background:#7cabb5;border-radius:50%}
+.rl-photo img{position:relative;width:100%;display:block;clip-path:polygon(4% 100%,6% 86%,9% 78%,13% 75%,24% 69%,19% 65%,18% 60%,23% 55%,26% 40%,29% 23%,33% 13%,39% 6%,48% 2%,56% 2%,65% 5%,71% 13%,75% 26%,77% 40%,81% 51%,85% 59%,85% 64%,97% 74%,100% 82%,100% 100%)}
+.rl-bio,.rl-info{padding:68px 0;grid-template-columns: .88fr 1.12fr;gap:7%}
+.rl-frame{overflow:hidden;border-radius:18px;position:relative;isolation:isolate}
+.rl-frame img{display:block;width:100%;height:100%;object-fit:cover}
+.rl-bio .rl-frame{aspect-ratio:1.22}
+.rl-bio img{object-position:center 21%}
+.rl-bio .rl-btn{margin-top:8px}
+.rl-band{background:#eff8fb}
+.rl-band>.rl-wrap,.rl-stories,.rl-contact{padding:66px 0}
+.rl-band h2,.rl-stories{text-align:center}
+.rl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:36px auto 24px}
+.rl-grid article{display:flex;flex-direction:column;background:white;padding:20px;border-radius:16px}
+.rl-grid article a{margin-top:auto;font-size:14px}
+.rl-grid article p{font-size:15px;margin:10px 0 20px}
+.rl-grid .rl-frame{aspect-ratio:1.72;border-radius:10px;margin-bottom:21px}
+.rl .prevencao img{object-position:50% 52%}
+.rl .infancia img{transform:scale(1.48);object-position:center 72%;transform-origin:73% 50%}
+.rl .bebe img{object-position:center 22%}
+.rl-stories .rl-frame{width:128px;aspect-ratio:1;border-radius:50%;margin:0 auto 18px}
+.rl-stories img{position:absolute;height:auto;max-width:none}
+.rl .festa img{width:168%;top:-57%;left:-22%}
+.rl .relatos img{width:220%;top:-110%;left:-51%}
+.rl .equipe img{width:176%;top:-26%;left:-5%}
+.rl blockquote{font-size:17px;line-height:1.6;padding:0 10px}
+.rl-info .rl-frame{aspect-ratio:1.18}
+.rl-info img{object-position:center 20%;transform:scale(1.09)}
+.rl-info h2{text-align:left;margin-bottom:20px}
+.rl-info details{padding:15px 0;border-bottom:1px solid #ccdde1}
+.rl-info summary{cursor:pointer;font-weight:650}
+.rl-info a{margin:20px 16px 0 0;font-size:14px}
+.rl-contact{justify-content:space-between}
+.rl .rl-chat{position:fixed;bottom:22px;right:22px;background:#138847;color:white;border-radius:50%;padding:12px;box-shadow:0 4px 15px #1233;z-index:5}
+.rl-chat svg{width:30px;height:30px}
+@media(max-width:980px){
+.rl header>nav,.rl-top:first-child a:nth-child(2){display:none}
+.rl header details{display:block}
+.rl header summary{list-style:none;font-size:25px;cursor:pointer}
+.rl header details nav{position:absolute;top:100%;right:0;flex-direction:column;align-items:start;background:white;box-shadow:0 12px 24px #1232;padding:25px;gap:18px}
+.rl header .rl-btn{margin-left:auto}
+.rl-grid{gap:14px}
+.rl-grid article{padding:14px}
+}
+@media(max-width:740px){
+.rl .rl-wrap{width:89%}
+.rl-top .rl-wrap,.rl header{gap:12px;justify-content:space-between}
+.rl .rl-top a{font-size:12px;margin:0}
+.rl-top:first-child a:nth-child(3){display:none}
+.rl header{min-height:72px}
+.rl header .brand img{height:52px!important;width:54px!important}
+.rl header a.rl-btn{font-size:13px;padding:10px 14px;gap:5px}
+.rl-hero .rl-wrap,.rl-bio,.rl-grid,.rl-info,.rl-contact{grid-template-columns:1fr;gap:26px}
+.rl-hero .rl-wrap{padding:34px 0 0}
+.rl-hero h1{text-align:center;font-size:clamp(35px,9vw,43px);max-width:310px;margin:auto}
+.rl-hero p{text-align:center;font-size:16px;margin:15px auto}
+.rl-hero ul{width:fit-content;margin:20px auto;font-size:15px}
+.rl-hero a.rl-btn{display:flex;width:fit-content;margin:auto}
+.rl-photo{max-width:315px;margin-bottom:-8px}
+.rl-bio,.rl-band>.rl-wrap,.rl-stories,.rl-contact{padding:42px 0}
+.rl-contact{flex-direction:column;align-items:start}
+.rl .rl-top:last-of-type .rl-wrap{flex-wrap:wrap;padding:14px 0 70px}
+.rl .rl-chat{right:12px;bottom:12px}
+}
